@@ -11,6 +11,12 @@ npm run dev
 
 打开终端显示的本地地址。打包：`npm run build`；预览成品：`npm run preview`。
 
+## Vercel 发布
+
+导入 GitHub 仓库，框架选择 Vite，安装命令 `npm ci`，构建命令 `npm run build`，输出目录 `dist`；无需环境变量。项目通过 `.npmrc` 和锁定文件使用公共 npm 源，可在公司网络以外安装依赖。
+
+若旧部署日志出现 `ENOTFOUND npm.corp.kuaishou.com`，请部署最新提交；手动重新部署时关闭使用旧构建缓存。不同域名的浏览器收藏进度独立保存。
+
 ## 玩法
 
 - 383 位角色、495 张时期与形态卡牌、18 个主题卡池，覆盖 15 个篇章与番外。
