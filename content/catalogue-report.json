@@ -1,0 +1,29 @@
+{
+  "cards": 495,
+  "characters": 383,
+  "formsAdded": 471,
+  "rarities": {
+    "UR": 10,
+    "SSR": 89,
+    "SR": 137,
+    "R": 134,
+    "N": 125
+  },
+  "eras": {
+    "wano": 57,
+    "legends": 35,
+    "summit": 75,
+    "egghead": 40,
+    "fishman": 31,
+    "thriller": 12,
+    "alabasta": 43,
+    "waterseven": 35,
+    "eastblue": 45,
+    "skypiea": 23,
+    "punkhazard": 11,
+    "dressrosa": 39,
+    "zou": 6,
+    "wholecake": 32,
+    "film": 11
+  }
+}
